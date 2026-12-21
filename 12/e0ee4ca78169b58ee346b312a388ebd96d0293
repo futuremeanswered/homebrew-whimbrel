@@ -1,0 +1,21 @@
+Casks/whimbrel.rb
+  s_046ab6bc09bf47::t_1cd04acb70c97a 1-22
+README.md
+  s_046ab6bc09bf47::t_f30191d810a0c0 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "12e0ee4ca78169b58ee346b312a388ebd96d0293",
+  "prompts": {},
+  "sessions": {
+    "s_046ab6bc09bf47": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1ba43116-d286-48e5-be82-4f69c5df4f34",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mike Pointer <mpointer@gmail.com>"
+    }
+  }
+}
