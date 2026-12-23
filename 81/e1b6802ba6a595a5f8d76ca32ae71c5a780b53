@@ -1,0 +1,19 @@
+Casks/whimbrel.rb
+  s_ea6a419b15975a::t_ad243f155ec808 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "81e1b6802ba6a595a5f8d76ca32ae71c5a780b53",
+  "prompts": {},
+  "sessions": {
+    "s_ea6a419b15975a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1c84448d-7791-5378-b2ec-e06b2fc03fac",
+        "model": "unknown"
+      },
+      "human_author": "Mike Pointer <mpointer@gmail.com>"
+    }
+  }
+}
