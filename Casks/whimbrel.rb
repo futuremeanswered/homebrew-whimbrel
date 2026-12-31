@@ -1,6 +1,6 @@
 cask "whimbrel" do
-  version "0.9.102"
-  sha256 "95b53156422faa466d7372301f0f2a2a8f9c8df5251dfa89a49fa6de80c8ef59"
+  version "0.9.103"
+  sha256 "d991d65ad318d4a569b7ba08910195e3cc1607398932352d765be16e629a3b29"
 
   url "https://github.com/mpointer/whimbrel/releases/download/v#{version}/Whimbrel-#{version}-mac.zip"
   name "Whimbrel"
